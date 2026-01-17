@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Yukthika ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --rose:#b11226;
+  --wine:#5a0f1b;
+  --pink:#f8c1cc;
+  --glass:rgba(255,255,255,0.18);
+}
+
+/* GLOBAL FIXES */
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(120deg,#5a0f1b,#b11226,#f8c1cc);
+  background-size:400% 400%;
+  animation:bgMove 15s ease infinite;
+  color:#fff;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  text-align:center;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,6vw,3.5rem);
+  line-height:1.2;
+}
+
+.hero span{color:var(--pink)}
+
+.hero p{
+  font-size:clamp(0.95rem,3.5vw,1.1rem);
+  opacity:0.9;
+}
+
+/* GLASS */
+.glass{
+  background:var(--glass);
+  backdrop-filter:blur(12px);
+  border-radius:20px;
+  padding:clamp(20px,5vw,32px);
+  box-shadow:0 12px 35px rgba(0,0,0,0.3);
+  max-width:700px;
+  margin:auto;
+}
+
+/* SECTIONS */
+.section{
+  padding:clamp(50px,10vw,90px) 15px;
+}
+
+.section-title{
+  font-family:'Playfair Display',serif;
+  text-align:center;
+  margin-bottom:30px;
+  font-size:clamp(1.6rem,5vw,2.3rem);
+}
+
+/* CARDS */
+.card-love{
+  background:#fff;
+  color:var(--wine);
+  border-radius:18px;
+  padding:24px;
+  text-align:center;
+  height:100%;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* PROMISES */
+.promise{
+  background:#fff;
+  color:#5a0f1b;
+  border-radius:50px;
+  padding:10px 18px;
+  margin:8px;
+  display:inline-block;
+  font-size:0.9rem;
+}
+
+/* POEM MODAL – FIXED */
+#poemModal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.8);
+  z-index:9999;
+  padding:15px;
+  overflow-y:auto;
+}
+
+#poemModal .glass{
+  max-width:600px;
+}
+
+/* BUTTON */
+.btn-love{
+  background:#fff;
+  color:#5a0f1b;
+  border:none;
+  border-radius:50px;
+  padding:12px 30px;
+  font-weight:500;
+}
+
+/* PETALS – SAFE */
+.petal{
+  position:absolute;
+  top:-10%;
+  animation:fall linear infinite;
+  opacity:0.6;
+  pointer-events:none;
+}
+
+@keyframes fall{
+  to{transform:translateY(120vh) rotate(360deg)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="glass">
+    <h1>Yukthika, <span>You Feel Like Home</span> 🌹</h1>
+    <p class="mt-3">
+      Some people arrive softly,<br>
+      and suddenly everything feels right.
+    </p>
+  </div>
+</section>
+
+<!-- FEELS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Yukthika Feels Like…</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="card-love">🌹<h6>Red Rose</h6><p>Love that never fades.</p></div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card-love">🌷<h6>Red Tulip</h6><p>Perfect love, always chosen.</p></div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card-love">🌸<h6>Peony</h6><p>Soft, rare, unforgettable.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="section">
+  <div class="container">
+    <div class="glass text-center">
+      <h3>A Letter for Yukthika 💌</h3>
+      <p class="mt-3">
+        Loving you is calm and certain,<br>
+        like lavender evenings and quiet smiles.<br><br>
+        I don’t search for forever anymore.<br>
+        I already found it in you.
+      </p>
+      <p class="mt-3">— From Kalyan ❤️</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+<section class="section text-center">
+  <h2 class="section-title">My Promises</h2>
+  <span class="promise">Choose you daily ❤️</span>
+  <span class="promise">Protect your peace 🌸</span>
+  <span class="promise">Grow together 🌱</span>
+  <span class="promise">Come back to you 🏡</span>
+</section>
+
+<!-- FINAL -->
+<section class="section text-center">
+  <h3>If Love Had a Name…</h3>
+  <h2 class="mt-2">It Would Be Yukthika 💖</h2>
+  <p class="opacity-75">— From Kalyan</p>
+  <button class="btn-love mt-3" onclick="openPoem()">Tap Here 🌹</button>
+</section>
+
+<!-- POEM MODAL -->
+<div id="poemModal">
+  <div class="glass text-center">
+    <h3>Yukthika 🌹</h3>
+    <p class="mt-3" style="line-height:1.8;">
+      You are my rhythm, my reason, my rhyme,<br>
+      My quiet forever, my pause in time.<br><br>
+      Where the world feels heavy, you make it light,<br>
+      Turning ordinary days into something bright.<br><br>
+      If love had a face, a voice, a view,<br>
+      It would look like life — standing next to you.
+    </p>
+    <p class="mt-3">— From Kalyan ❤️</p>
+    <button class="btn-love mt-3" onclick="closePoem()">Close 💖</button>
+  </div>
+</div>
+
+<script>
+function openPoem(){document.getElementById("poemModal").style.display="block"}
+function closePoem(){document.getElementById("poemModal").style.display="none"}
+
+for(let i=0;i<20;i++){
+  const p=document.createElement("div");
+  p.className="petal";
+  p.innerHTML=Math.random()>0.5?"🌸":"❤️";
+  p.style.left=Math.random()*100+"vw";
+  p.style.fontSize=14+Math.random()*10+"px";
+  p.style.animationDuration=8+Math.random()*6+"s";
+  document.body.appendChild(p);
+}
+</script>
+
+</body>
+</html>
